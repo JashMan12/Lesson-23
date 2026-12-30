@@ -1,4 +1,4 @@
-grades = {"Alice": 85, "Bob": 92, "Charlie": 78, "David": 95, "Eve": 88}
+grades = {"Adrain": 67, "Ryan": 85, "Nathan": 54, "Aidan": 45, "Jaden": 100}
 
 # 1. Calculate Average
 total = sum(grades.values())
